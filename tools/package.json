@@ -1,0 +1,10 @@
+{
+  "name": "linear1-tools",
+  "version": "1.0.0",
+  "description": "Linear-1 deterministic tools",
+  "main": "verify_jira.js",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}

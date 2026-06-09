@@ -1,0 +1,14 @@
+{
+  "name": "jira-test-plan-app",
+  "version": "1.0.0",
+  "description": "Linear-2: Lightweight React app for Jira Test Plan creation",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && node server.js\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && node server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
